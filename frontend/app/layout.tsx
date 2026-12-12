@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import "mathlive";
+import "mathlive/static.css";
 
 const myFont = localFont({
   src: "./font/Vazirmatn-Regular.woff2",

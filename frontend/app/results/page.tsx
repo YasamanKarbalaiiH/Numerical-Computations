@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import "mathlive";
+import MathFormula from "../components/MathFormula";
 
 interface InputData {
   equation: string;
@@ -51,10 +53,11 @@ export default function ResultsPage() {
         <div className="mt-6 rounded-2xl border border-border bg-white p-6">
           <div className="space-y-4">
             <div>
-              <p className="text-sm text-text-secondary">تابع</p>
-              <p dir="ltr" className="mt-1 font-semibold text-primary-dark">
-                {input.equation}
-              </p>
+              <div>
+                <p className="text-sm text-text-secondary">تابع</p>
+
+                <MathFormula equation={input.equation} className="mt-2" />
+              </div>
             </div>
 
             <div>

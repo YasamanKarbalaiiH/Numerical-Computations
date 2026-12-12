@@ -1,8 +1,11 @@
 "use client";
-
+import "mathlive";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
+
+import { Calculator, Sigma } from "lucide-react";
+import MathFormula from "./components/MathFormula";
 
 export default function Home() {
   const [equation, setEquation] = useState("x^3 - 2x - 5");
@@ -13,6 +16,7 @@ export default function Home() {
   const [b, setB] = useState("3");
   const [tolerance, setTolerance] = useState("1e-6");
   const [submitted, setSubmitted] = useState(false);
+
   useEffect(() => {
     const timer = setTimeout(() => {
       setLoading(false);
@@ -144,9 +148,13 @@ export default function Home() {
         {/* Formula */}
         <section className="mb-8 rounded-2xl border border-border bg-white p-5 sm:p-6">
           <div className="mb-3 flex items-center justify-between">
-            <h3 className="font-bold text-text-primary">
-              رابطه ریاضی روش نابجایی
-            </h3>
+            <div className="flex items-center ">
+              <Sigma />
+              <h3 className="font-bold text-text-primary">
+                رابطه ریاضی روش نابجایی
+              </h3>
+            </div>
+
             <span className="text-xs text-text-muted">Formula</span>
           </div>
 
@@ -173,7 +181,7 @@ export default function Home() {
             </div>
 
             <div className="hidden h-11 w-11 items-center justify-center rounded-xl bg-blue-bg text-xl text-primary-dark sm:flex">
-              ƒ
+              <Calculator />
             </div>
           </div>
 
@@ -187,21 +195,15 @@ export default function Home() {
                 تابع f(x)
               </label>
 
-              <div className="relative">
-                <input
-                  id="equation"
-                  type="text"
-                  value={equation}
-                  onChange={(e) => {
-                    setEquation(e.target.value);
-                    setSubmitted(false);
-                  }}
-                  dir="ltr"
-                  required
-                  className="w-full rounded-xl border border-border bg-background/50 px-4 py-3.5 text-left text-sm text-text-primary outline-none transition focus:border-primary focus:ring-4 focus:ring-blue-bg"
-                  placeholder="مثلاً: x^3 - 2x - 5"
-                />
-              </div>
+              <MathFormula
+                equation={equation}
+                onChange={(value) => {
+                  setEquation(value);
+                  setSubmitted(false);
+                }}
+                readOnly={false}
+                className="w-full rounded-xl border border-border bg-background/50 text-left outline-none transition focus-within:border-primary focus-within:ring-4 focus-within:ring-blue-bg"
+              />
 
               <p className="mt-2 text-xs text-text-muted">
                 تابعی را وارد کنید که قصد یافتن ریشه آن را دارید.
