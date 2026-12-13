@@ -33,6 +33,7 @@ c = \frac{a f(b) - b f(a)}{f(b) - f(a)}
 ## Preview
 
 ![False Position Method Preview](./frontend/public/problem.png)
+![False Position Method Preview](./frontend/public/preview.png)
 
 ## Getting Started
 
