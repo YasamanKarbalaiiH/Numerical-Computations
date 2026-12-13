@@ -51,7 +51,7 @@ export default function Home() {
 
     setTimeout(() => {
       router.push("/results");
-    }, 3000);
+    }, 2000);
   }
 
   if (loading) {
@@ -66,24 +66,12 @@ export default function Home() {
             playsInline
             className="mb-5 h-44 w-44 object-contain"
           />
-
-          <h2 className="text-xl font-bold text-primary-dark">
-            در حال اجرای الگوریتم نابجایی
-          </h2>
-
-          <p className="mt-3 text-center text-sm leading-7 text-text-secondary">
-            اطلاعات ورودی دریافت شد.
-            <br />
-            در حال آماده‌سازی نتایج محاسبات هستیم.
-          </p>
-
-          <div className="mt-8 h-1.5 w-full overflow-hidden rounded-full bg-blue-bg">
-            <div className="h-full w-1/2 animate-pulse rounded-full bg-primary" />
-          </div>
-
           <span className="mt-4 text-xs text-text-muted">
             لطفاً منتظر بمانید...
           </span>
+          <div className="mt-8 h-1.5 w-full overflow-hidden rounded-full bg-blue-bg">
+            <div className="h-full w-1/2 animate-pulse rounded-full bg-primary" />
+          </div>
         </div>
       </main>
     );
