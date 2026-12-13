@@ -3,6 +3,7 @@
 A web-based implementation of the **False Position Method (Regula Falsi)** for finding the roots of nonlinear equations.
 
 ## Features
+
 - Enter mathematical equations using MathLive.
 - Define the initial interval.
 - Set the desired calculation tolerance.
@@ -11,6 +12,7 @@ A web-based implementation of the **False Position Method (Regula Falsi)** for f
 - Step-by-step numerical computation results.
 
 ## Tech Stack
+
 - Next.js
 - React
 - TypeScript
@@ -19,6 +21,7 @@ A web-based implementation of the **False Position Method (Regula Falsi)** for f
 - Lucide React
 
 ## Method
+
 The False Position Method is a numerical root-finding algorithm that estimates a root by drawing a secant line between two points and finding its intersection with the x-axis.
 
 The approximation formula is:
@@ -26,6 +29,10 @@ The approximation formula is:
 \[
 c = \frac{a f(b) - b f(a)}{f(b) - f(a)}
 \]
+
+## Preview
+
+![False Position Method Preview](./frontend/public/problem.png)
 
 ## Getting Started
 
@@ -44,4 +51,5 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Purpose
+
 This project was developed as part of a Numerical Computation course to explore and visualize the False Position numerical method.

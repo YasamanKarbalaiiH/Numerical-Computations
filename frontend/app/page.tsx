@@ -3,7 +3,8 @@ import "mathlive";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
-
+import Image from "next/image";
+import problem from "../public/problem.png";
 import { Calculator, Sigma } from "lucide-react";
 import MathFormula from "./components/MathFormula";
 
@@ -125,8 +126,17 @@ export default function Home() {
           <h2 className="text-2xl font-bold text-text-primary sm:text-3xl">
             روش نابجایی
           </h2>
+          <p className="text-text-secondary mt-2 mb-2">صورت سوال :</p>
+          <p className="flex items-center justify-start">
+            <Image
+              src={problem}
+              alt="Project preview"
+              width={600}
+              height={200}
+            />
+          </p>
 
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-text-secondary sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-text-secondary sm:text-base">
             در این بخش می‌توانید تابع موردنظر، بازه اولیه و دقت محاسبات را مشخص
             کنید و روند پیدا کردن ریشه معادله را به‌صورت مرحله‌به‌مرحله مشاهده
             کنید.
