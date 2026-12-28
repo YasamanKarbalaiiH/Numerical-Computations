@@ -316,7 +316,7 @@ export default function Home() {
               </div>
             )}
 
-            <div className="border-t border-border pt-6">
+            <div className="border-t border-border pt-6 flex items-center justify-center">
               <button
                 type="submit"
                 disabled={loading}
