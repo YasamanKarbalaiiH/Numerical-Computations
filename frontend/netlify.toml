@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  # Relative to the project's base directory (frontend)
+  publish = ".next"
+
+# Serves the Next.js build. Without it, the output is uploaded as plain files
+# and every page returns 404.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
