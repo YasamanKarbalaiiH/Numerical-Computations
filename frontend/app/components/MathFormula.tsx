@@ -63,7 +63,7 @@ export default function MathFormula({
       container.replaceChildren();
       mathFieldRef.current = null;
     };
-  }, [readOnly, onChange, equation]);
+  }, [readOnly, onChange]);
 
   useEffect(() => {
     if (mathFieldRef.current && mathFieldRef.current.value !== equation) {
