@@ -124,7 +124,7 @@ export default function Home() {
               </p>
 
               <p className="mt-1 text-sm text-text-secondary">
-                اعضای گروه : زینب زینلی ، یاسمن کربلایی ، آرین ملک
+                اعضای گروه : زینب زینلی ، یاسمن کربلایی
               </p>
 
               <p className="mt-1 text-sm text-text-secondary">پاییز 1405</p>
